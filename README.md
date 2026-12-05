@@ -1,0 +1,2 @@
+# Computational-Framework-for-Drug-Target-Interaction-Prediction-Using-Machine-Learning-Techniques
+Developed a drug target interaction prediction framework using Random Forest, Artificial Neural Network , Graph Neural Network and XGBoost. Utilized ECFP4 molecular fingerprints and Amino Acid Composition features for drug and protein representation, respectively. Models were trained on the ChEMBL database and independently evaluated using DAVIS. 
