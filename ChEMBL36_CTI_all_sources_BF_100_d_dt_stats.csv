@@ -1,0 +1,41 @@
+column;column_description;subset_type;counts
+parent_molregno;compound ID;all;574954
+parent_molregno;compound ID;comparators;573877
+parent_molregno;compound ID;drugs;1375
+parent_molregno;compound ID;candidates;1184
+parent_molregno;compound ID;candidates_phase_3;390
+parent_molregno;compound ID;candidates_phase_2;682
+parent_molregno;compound ID;candidates_phase_1;109
+parent_molregno;compound ID;candidates_phase_0;3
+tid;target ID;all;457
+tid;target ID;comparators;457
+tid;target ID;drugs;457
+tid;target ID;candidates;374
+tid;target ID;candidates_phase_3;267
+tid;target ID;candidates_phase_2;325
+tid;target ID;candidates_phase_1;108
+tid;target ID;candidates_phase_0;12
+tid_mutation;target ID with mutation annotations;all;490
+tid_mutation;target ID with mutation annotations;comparators;490
+tid_mutation;target ID with mutation annotations;drugs;490
+tid_mutation;target ID with mutation annotations;candidates;398
+tid_mutation;target ID with mutation annotations;candidates_phase_3;284
+tid_mutation;target ID with mutation annotations;candidates_phase_2;342
+tid_mutation;target ID with mutation annotations;candidates_phase_1;120
+tid_mutation;target ID with mutation annotations;candidates_phase_0;12
+cpd_target_pair;compound-target pair;all;853814
+cpd_target_pair;compound-target pair;comparators;848419
+cpd_target_pair;compound-target pair;drugs;3049
+cpd_target_pair;compound-target pair;candidates;2346
+cpd_target_pair;compound-target pair;candidates_phase_3;765
+cpd_target_pair;compound-target pair;candidates_phase_2;1311
+cpd_target_pair;compound-target pair;candidates_phase_1;258
+cpd_target_pair;compound-target pair;candidates_phase_0;12
+cpd_target_pair_mutation;compound-target pair with mutation annotations;all;861360
+cpd_target_pair_mutation;compound-target pair with mutation annotations;comparators;855700
+cpd_target_pair_mutation;compound-target pair with mutation annotations;drugs;3218
+cpd_target_pair_mutation;compound-target pair with mutation annotations;candidates;2442
+cpd_target_pair_mutation;compound-target pair with mutation annotations;candidates_phase_3;804
+cpd_target_pair_mutation;compound-target pair with mutation annotations;candidates_phase_2;1352
+cpd_target_pair_mutation;compound-target pair with mutation annotations;candidates_phase_1;274
+cpd_target_pair_mutation;compound-target pair with mutation annotations;candidates_phase_0;12
